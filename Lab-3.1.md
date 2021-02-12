@@ -1,0 +1,3 @@
+Lab review 
+
+In this lab, we went over arp in more detail and the different ways it works. We looked at the requests, replies, and components. This includes the source and destination addresses. Making sure that after every arp request and reply set we complete, we should clear our arp cache before doing another set at a different destination address.  We looked at arp for LANS and public DHS Servers.  
