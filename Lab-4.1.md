@@ -1,3 +1,11 @@
+## About
+
+This lab was about Routing and evaluating the different pieces that are involved in this process. We enter the IPv4 address, subnet mask, getaway address, and other information. This helped us understand how ping happens between different PCs. We also looked at the changes that happen to the MAC address when pinging at an IP address and what influence the changes. 
+
+***
+
+### Questions and Answers
+
 How do you set the gateway address on a workstation in Packet Tracer?
 > To set the getaway address on a workstation in Packet Tracer, you first click the workstation. Next, you click the config tab. In that tab, you will find multiple sections where you can enter information. Enter the getaway address in the box next to the default getaway. 
 
