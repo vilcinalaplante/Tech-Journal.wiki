@@ -9,6 +9,7 @@ Document your use of "Simulation Mode" for the HTTP protocol
 
 Document how to save configurations on routers, including the IOS commands
 >  go to Router on the  Config Tab and click Save on the same line as NVRAM.
+
 >  IOS command: Save NVRAM
 
 Discuss how to "enable" a router port.
@@ -16,4 +17,5 @@ Discuss how to "enable" a router port.
 
 Enter useful Packet Tracer Tips/Tricks you pick up
 > N/A for now
+
 > I don't know any tricks
