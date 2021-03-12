@@ -7,4 +7,6 @@ Classful Subnetting
 
 Notes
 
-Link to the subnet sheet: https://docs.google.com/spreadsheets/d/10Tex-UnPtFnZEfgs_5b7YFpgZC9wK7goJF5LPphV5lQ/edit?usp=sharing
+Link to the subnet sheet
+
+ https://docs.google.com/spreadsheets/d/10Tex-UnPtFnZEfgs_5b7YFpgZC9wK7goJF5LPphV5lQ/edit?usp=sharing
