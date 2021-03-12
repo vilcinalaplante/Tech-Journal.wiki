@@ -6,6 +6,7 @@ Classful Subnetting
 > It was kinda hard for me to understand. I took a week after being taught the topic to get a better understanding. I need a bit more time understanding how to identity subnet address but I got it down for the most part. 
 
 Notes
+> Comment for self: learn more about IOS commands 
 
 Link to the subnet sheet
 
