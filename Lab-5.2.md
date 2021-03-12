@@ -8,6 +8,5 @@ Classful Subnetting
 Notes
 > Comment for self: learn more about IOS commands 
 
-Link to the subnet sheet
-
- https://docs.google.com/spreadsheets/d/10Tex-UnPtFnZEfgs_5b7YFpgZC9wK7goJF5LPphV5lQ/edit?usp=sharing
+Subnet Sheet
+ > https://docs.google.com/spreadsheets/d/10Tex-UnPtFnZEfgs_5b7YFpgZC9wK7goJF5LPphV5lQ/edit?usp=sharing
