@@ -1,0 +1,1 @@
+We took a copy of lab 5.2 and switch the networks we were using. We included a mix of /27 and /30. 
